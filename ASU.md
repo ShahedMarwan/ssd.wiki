@@ -1,7 +1,7 @@
 ## EDUGATE
-1. What is Edugate?
-2. Why using Edugate?
-3. sigin in Edugate ?
+1. [What is Edugate?](#what-is-Edugate?)
+2. [Why using Edugate?](#Why-using-Edugate?)
+3. [sigin in Edugate?](#Sigin-in-Edugate?)
 
 
 
@@ -15,4 +15,10 @@ Using Edugate offers a centralized platform for accessing educational resources,
 ![](https://github.com/ShahedMarwan/ssd/blob/main/Capture22.PNG)
 
 # Sigin in Edugate?
- 1
+1. asu acount
+2. write username
+3. write password
+
+
+
+
