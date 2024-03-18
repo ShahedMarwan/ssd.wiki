@@ -18,7 +18,7 @@ Using Edugate offers a centralized platform for accessing educational resources,
 1. asu acount
 2. write username
 3. write password
-
+![](https://github.com/ShahedMarwan/ssd/blob/main/Screenshot%202024-03-18%202055466666.png)
 
 
 
