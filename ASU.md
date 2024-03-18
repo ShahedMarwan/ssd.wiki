@@ -9,4 +9,4 @@
 
 
 # why using edugate?
-we are strategic partners with leading private universities in the Arab world and have strong partnerships with European, American, and Canadian universities.
+we are strategic partners with leading private universities in the Arab world and have strong partnerships with European, American, and Canadian universities and submit the homework 
