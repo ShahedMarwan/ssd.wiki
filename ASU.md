@@ -1,8 +1,8 @@
 ## EDUGATE
-1. [What is Edugate?](#what-is-Edugate?)
-2. [Why using Edugate?](#Why-using-Edugate?)
-3. [sigin in Edugate?](#Sigin-in-Edugate?)
-4. [How to submit assignment?](#How-to-assignment?)
+1. [What is Edugate?](#what-is-Edugate)
+2. [Why using Edugate?](#Why-using-Edugate)
+3. [sigin in Edugate?](#Sigin-in-Edugate)
+4. [How to submit assignment?](#How-to-assignment)
 
 
 
